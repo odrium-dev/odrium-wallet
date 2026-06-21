@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.1.0-blue" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.2.0-blue" alt="Version">
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey" alt="Platform">
   <img src="https://img.shields.io/badge/license-Proprietary-red" alt="License">
 </p>
@@ -32,31 +32,23 @@ Visit **[odrium.com](https://odrium.com)** for more information.
 
 ---
 
-## What's New in 1.1.0
-
-- **Multiple wallets** — Create or import several independent wallets and switch between them from the sidebar, each with its own encrypted vault and password.
-- **Wallet picker on unlock** — Choose which wallet to open right from the unlock screen.
-- **Native OS notifications** — Incoming deposits now raise a system notification when the window isn't focused, in addition to the in-app toast. Send a test notification from **Settings → Notifications**.
-
----
-
 ## Download
 
 ### macOS (Apple Silicon)
 
-[![Download DMG](https://img.shields.io/badge/Download-DMG%20(universal)-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.1.0/Odrium_1.1.0_universal.dmg)
+[![Download DMG](https://img.shields.io/badge/Download-DMG%20(universal)-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.2.0/Odrium_1.2.0_universal.dmg)
 
-**File:** `Odrium_1.1.0_universal.dmg` (113 MB)
+**File:** `Odrium_1.2.0_universal.dmg` (15.5 MB)
 
 ### Linux (Debian/Ubuntu)
 
-[![Download DEB](https://img.shields.io/badge/Download-DEB%20(amd64)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.1.0/Odrium_1.1.0_amd64.deb)
+[![Download DEB](https://img.shields.io/badge/Download-DEB%20(amd64)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.2.0/Odrium_1.2.0_amd64.deb)
 
-**File:** `Odrium_1.1.0_amd64.deb` (57 MB)
+**File:** `Odrium_1.2.0_amd64.deb` (8.8 MB)
 
 ```bash
 # Install on Debian/Ubuntu
-sudo dpkg -i Odrium_1.1.0_amd64.deb
+sudo dpkg -i Odrium_1.2.0_amd64.deb
 ```
 
 ---
