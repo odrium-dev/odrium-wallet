@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.2.0-blue" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.3.0-blue" alt="Version">
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey" alt="Platform">
   <img src="https://img.shields.io/badge/license-Proprietary-red" alt="License">
 </p>
@@ -36,19 +36,19 @@ Visit **[odrium.com](https://odrium.com)** for more information.
 
 ### macOS (Apple Silicon)
 
-[![Download DMG](https://img.shields.io/badge/Download-DMG%20(universal)-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.2.0/Odrium_1.2.0_universal.dmg)
+[![Download DMG](https://img.shields.io/badge/Download-DMG%20(universal)-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.3.0/Odrium_1.3.0_universal.dmg)
 
-**File:** `Odrium_1.2.0_universal.dmg` (15.5 MB)
+**File:** `Odrium_1.3.0_universal.dmg` (20.1 MB)
 
 ### Linux (Debian/Ubuntu)
 
-[![Download DEB](https://img.shields.io/badge/Download-DEB%20(amd64)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.2.0/Odrium_1.2.0_amd64.deb)
+[![Download DEB](https://img.shields.io/badge/Download-DEB%20(amd64)-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/odrium-dev/odrium-wallet/releases/download/v1.3.0/Odrium_1.3.0_amd64.deb)
 
-**File:** `Odrium_1.2.0_amd64.deb` (8.8 MB)
+**File:** `Odrium_1.3.0_amd64.deb` (11.2 MB)
 
 ```bash
 # Install on Debian/Ubuntu
-sudo dpkg -i Odrium_1.2.0_amd64.deb
+sudo dpkg -i Odrium_1.3.0_amd64.deb
 ```
 
 ---
